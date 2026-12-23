@@ -558,6 +558,7 @@ Decentralized finance (#defi) is the movement that leverages open source softwar
 3. [The Graph](https://thegraph.com/) allows you easily get any public data from blockchain
 4. [DeFi Pulse](https://defipulse.com/). Here you can track one of the main DeFi product metric Total Value Locked (TVL) for exisiting dApps
 5. [DeFi Market Cap](https://defimarketcap.io/) 
+6. [BTCMox AMM Price Impact Calculator](https://www.btcmox.com/amm-price-impact-calculator/) compares the average price of a constant-product swap with the initial reserve price, including fees.
 
 ## Business models and pricing
 1. [The crypto price innovation cycle](https://a16z.com/2020/05/15/the-crypto-price-innovation-cycle/) by Chris Dixon and Eddy Lazzarin
